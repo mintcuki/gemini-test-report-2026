@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>시스템 테스트 결과 보고서</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="report-container">
+        <header class="report-header">
+            <h1>시스템 테스트 결과 보고서</h1>
+            <div class="meta-info">
+                <p><strong>프로젝트명:</strong> Gemini Project Alpha</p>
+                <p><strong>작성일:</strong> 2026년 1월 7일</p>
+                <p><strong>작성자:</strong> QA 팀</p>
+            </div>
+        </header>
+
+        <section class="summary">
+            <h2>1. 개요</h2>
+            <p>본 보고서는 4세대 나이스(NEIS) 시스템 연동 및 데이터 처리 모듈에 대한 1차 통합 테스트 결과를 요약합니다.</p>
+        </section>
+
+        <section class="results">
+            <h2>2. 테스트 결과 요약</h2>
+            <table class="result-table">
+                <thead>
+                    <tr>
+                        <th>테스트 항목</th>
+                        <th>총 케이스</th>
+                        <th>성공</th>
+                        <th>실패</th>
+                        <th>성공률</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>로그인/인증</td>
+                        <td>50</td>
+                        <td>50</td>
+                        <td>0</td>
+                        <td class="pass">100%</td>
+                    </tr>
+                    <tr>
+                        <td>데이터 다운로드</td>
+                        <td>120</td>
+                        <td>118</td>
+                        <td>2</td>
+                        <td class="warn">98.3%</td>
+                    </tr>
+                    <tr>
+                        <td>PDF 파싱</td>
+                        <td>80</td>
+                        <td>80</td>
+                        <td>0</td>
+                        <td class="pass">100%</td>
+                    </tr>
+                    <tr>
+                        <td>UI 렌더링</td>
+                        <td>45</td>
+                        <td>45</td>
+                        <td>0</td>
+                        <td class="pass">100%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="charts">
+            <h2>3. 성능 지표</h2>
+            <div class="chart-placeholder">
+                <div class="bar" style="height: 80%;" title="CPU 사용량"><span>CPU</span></div>
+                <div class="bar" style="height: 60%;" title="메모리 사용량"><span>Memory</span></div>
+                <div class="bar" style="height: 40%;" title="디스크 I/O"><span>Disk</span></div>
+                <div class="bar" style="height: 90%;" title="네트워크 트래픽"><span>Network</span></div>
+            </div>
+            <p class="caption">그림 1. 시스템 리소스 사용량 추이</p>
+        </section>
+
+        <footer class="report-footer">
+            <p>CONFIDENTIAL - INTERNAL USE ONLY</p>
+        </footer>
+    </div>
+</body>
+</html>

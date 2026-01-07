@@ -1,0 +1,116 @@
+:root {
+    --primary-color: #2c3e50;
+    --accent-color: #3498db;
+    --bg-color: #f5f6fa;
+    --paper-color: #ffffff;
+    --text-color: #333;
+    --border-color: #ddd;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.report-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: var(--paper-color);
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+.report-header {
+    border-bottom: 2px solid var(--primary-color);
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+}
+
+.report-header h1 {
+    color: var(--primary-color);
+    margin: 0 0 10px 0;
+}
+
+.meta-info p {
+    margin: 5px 0;
+    color: #666;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: var(--accent-color);
+    border-left: 4px solid var(--accent-color);
+    padding-left: 10px;
+}
+
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.result-table th, .result-table td {
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    text-align: center;
+}
+
+.result-table th {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.pass { color: green; font-weight: bold; }
+.warn { color: orange; font-weight: bold; }
+.fail { color: red; font-weight: bold; }
+
+.chart-placeholder {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    height: 200px;
+    background-color: #f9f9f9;
+    border: 1px dashed #ccc;
+    padding: 20px;
+    margin-top: 15px;
+}
+
+.bar {
+    width: 40px;
+    background-color: var(--accent-color);
+    position: relative;
+    border-radius: 4px 4px 0 0;
+    transition: height 0.5s ease;
+}
+
+.bar span {
+    position: absolute;
+    bottom: -25px;
+    width: 100%;
+    text-align: center;
+    font-size: 12px;
+}
+
+.caption {
+    text-align: center;
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+}
+
+.report-footer {
+    margin-top: 50px;
+    text-align: center;
+    font-size: 0.8em;
+    color: #999;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
